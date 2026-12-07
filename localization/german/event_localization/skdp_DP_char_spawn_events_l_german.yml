@@ -1,0 +1,66 @@
+﻿l_german:
+  skdp_char_spawner.t:1 "Charaktergenerator"
+  skdp_char_spawner.d:0 "Erzeuge beliebige Charaktere. Die gewünschte Anzahl kannst du oben auswählen."
+
+  skdp_char_spawner.numb.t:1 "Anzahl auswählen"
+  skdp_char_spawner.numb.d:0 "Wähle die Anzahl der zu erzeugenden Charaktere. Gilt für alle Menüpunkte außer Ratsmitgliedern."
+
+  skdp_char_spawner.councillors.t:1 "Ratsmitglieder erzeugen"
+  skdp_char_spawner.councillors.d:0 "Diese Ratsmitglieder werden direkt auf ihren jeweiligen Ratspositionen eingesetzt."
+
+  skdp_char_spawner.heirs.t:1 "Erben erzeugen"
+  skdp_char_spawner.heirs.d:0 "Hier kannst du zwischen drei Arten von Erben wählen: Hervorragend, Normal und Schlecht. Außerdem lassen sich Geschlecht und Alter des Kindes festlegen."
+
+  skdp_char_spawner.courtiers.t:1 "Höflinge erzeugen"
+  skdp_char_spawner.courtiers.d:0 "Füge deinem Hof neue Höflinge hinzu."
+
+  skdp_char_spawner.numb1:0 "1"
+  skdp_char_spawner.numb2:0 "2"
+  skdp_char_spawner.numb5:0 "5"
+  skdp_char_spawner.numb10:0 "10"
+
+  skdp_char_spawner.add_immortal:0 "Unsterblich: Ein"
+  skdp_char_spawner.remove_immortal:0 "Unsterblich: Aus"
+
+  skdp_char_spawner.add_100_stat_man:0 "Allmächtige Eigenschaft: Ein"
+  skdp_char_spawner.remove_100_stat_man:0 "Allmächtige Eigenschaft: Aus"
+
+  skdp_char_spawner.switch_m:0 "Geschlecht: Männlich"
+  skdp_char_spawner.switch_f:0 "Geschlecht: Weiblich"
+
+  skdp_char_spawner.diplo_councillor:0 "Diplomatie-Ratsmitglied"
+  skdp_char_spawner.martial_councillor:0 "Kriegsführungs-Ratsmitglied"
+  skdp_char_spawner.steward_councillor:0 "Verwaltungs-Ratsmitglied"
+  skdp_char_spawner.intrigue_councillor:0 "Intrigen-Ratsmitglied"
+  skdp_char_spawner.learning_councillor:0 "Bildungs-Ratsmitglied"
+
+  skdp_char_spawner.norm_heir:0 "Normal"
+  skdp_char_spawner.great_heir:0 "Hervorragend"
+  skdp_char_spawner.shitty_heir:0 "Schlecht"
+
+  skdp_char_spawner.heir_age_0:0 "Alter des Erben: 0"
+  skdp_char_spawner.heir_age_3:0 "Alter des Erben: 3"
+  skdp_char_spawner.heir_age_6:0 "Alter des Erben: 6"
+  skdp_char_spawner.heir_age_9:0 "Alter des Erben: 9"
+  skdp_char_spawner.heir_age_12:0 "Alter des Erben: 12"
+  skdp_char_spawner.heir_age_15:0 "Alter des Erben: 15"
+  skdp_char_spawner.heir_age_18:0 "Alter des Erben: 18"
+
+  skdp_char_spawner.m_vassal:0 "Männlicher Vasall"
+  skdp_char_spawner.f_vassal:0 "Weiblicher Vasall"
+
+  skdp_char_spawner.m_dyn_vassal:0 "Männlicher Vasall (Blutsverwandt)"
+  skdp_char_spawner.f_dyn_vassal:0 "Weiblicher Vasall (Blutsverwandt)"
+
+  skdp_char_spawner.courtiers.m_courtier:0 "Gewöhnlicher männlicher Höfling"
+  skdp_char_spawner.courtiers.f_courtier:0 "Gewöhnliche weibliche Höflingin"
+
+  skdp_char_spawner.courtiers.m_courtier_good:0 "Perfekter männlicher Höfling"
+  skdp_char_spawner.courtiers.f_courtier_good:0 "Perfekte weibliche Höflingin"
+
+  skdp_char_numb_1_TT:0 "Es wird entsprechend der aktuellen Auswahl ein Charakter erzeugt."
+  skdp_char_numb_2_TT:0 "Es werden entsprechend der aktuellen Auswahl zwei Charaktere erzeugt."
+  skdp_char_numb_5_TT:0 "Es werden entsprechend der aktuellen Auswahl fünf Charaktere erzeugt."
+  skdp_char_numb_10_TT:0 "Es werden entsprechend der aktuellen Auswahl zehn Charaktere erzeugt."
+
+  skdp_improved_stats_effect_TT:0 "Die Werte deines Hofpriesters werden verbessert. Dies ist aufgrund von Einschränkungen des Spielsystems erforderlich."

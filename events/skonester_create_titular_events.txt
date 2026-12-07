@@ -184,8 +184,6 @@ skonester_create_titular.1010 = {
 		animation = war_defender
 	}
 
-	desc = skonester_create_titular.1001.desc
-
 	option = {
 		name = skonester_create_titular.1001.duchy
 		trigger_event = skonester_create_titular.1011
@@ -325,8 +323,6 @@ skonester_create_titular.1020 = {
 		character = scope:recipient
 		animation = war_defender
 	}
-
-	desc = skonester_create_titular.1001.desc
 
 	option = {
 		name = skonester_create_titular.1001.duchy

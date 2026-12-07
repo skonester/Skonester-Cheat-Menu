@@ -1,0 +1,17 @@
+﻿# CK3 1.21 (Florin) removed vanilla extra_building_slot and moved buildings into districts.
+# "Grant New Grounds for Building" (pcm_b_add_building_slot_7_sub_realm_decision)
+# now grants an extra standard district slot, the 1.21 equivalent of new building ground
+# (vanilla province_size_level_* modifiers use the same district_slot_add).
+skonester_extra_district_slot = {
+	icon = positive
+	stacking = yes
+	district_slot_add = 1
+}
+
+# Kept so saves that already received it during 1.21 testing stay valid.
+# Adds one building slot to the barony's holding district.
+skonester_extra_building_slot = {
+	icon = positive
+	stacking = yes
+	building_slot_add = 1
+}

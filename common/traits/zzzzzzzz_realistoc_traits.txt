@@ -109,7 +109,6 @@ greatest_lord_np = {
 	inherit_from_real_father = no
 	category = fame # CK3 1.20: was fame = yes
 	inherit_chance = 0
-	good = yes
 
 	desc = {
 		first_valid = {
@@ -218,7 +217,6 @@ insane_generale = {
 
 	category = fame # CK3 1.20: was fame = yes
 	inherit_chance = 0
-	good = yes
 	scheme_discovery_chance_mult = 0.1
 	flag = lower_chance_of_dying_in_combat
 
@@ -256,7 +254,6 @@ insane_opinion_fv = {
 
 	category = fame # CK3 1.20: was fame = yes
 	inherit_chance = 0
-	good = yes
 
 	vassal_opinion = 3400
 
@@ -268,7 +265,6 @@ insane_opinion_fa = {
 
 	category = fame # CK3 1.20: was fame = yes
 	inherit_chance = 0
-	good = yes
 
 	general_opinion = 3400
 
@@ -280,7 +276,6 @@ crazyminded_psycho = {
 
 	category = fame # CK3 1.20: was fame = yes
 	inherit_chance = 0
-	good = yes
 
 ai_honor = -300
 ai_zeal = -300
@@ -302,7 +297,6 @@ goodguy_toc = {
 
 	category = fame # CK3 1.20: was fame = yes
 	inherit_chance = 0
-	good = yes
 
 ai_honor = 300
 ai_zeal = 300
@@ -322,7 +316,6 @@ pantokratorus_a = {
 
 	category = fame # CK3 1.20: was fame = yes
 	inherit_chance = 0
-	good = yes
 
 general_opinion = 3400
 ai_war_cooldown = -0.99
@@ -833,7 +826,6 @@ toc_gamer0 = {
 	physical = yes
 	#genetic = yes
 	#inherit_chance = 100
-	good = yes
 
 ai_war_cooldown = -0.99
 tyranny_gain_mult = -0.99
@@ -1068,7 +1060,6 @@ toc_immortal = {
 physical = yes
 #genetic = yes
 inherit_chance = 0
-good = yes
 
 immortal = yes
 

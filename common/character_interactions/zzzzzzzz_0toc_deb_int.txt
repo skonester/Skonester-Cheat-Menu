@@ -1381,5 +1381,5 @@ toc_finishcounciltask_interaction = {
 # CK3 1.20 cleanup: removed tocmod's copy of vanilla `marry_off_interaction` ("Find Spouse"). It used the same key,
 # so it replaced vanilla's for every player, was only shown while the Skonester interaction menu was open, and was a
 # pre-1.20 copy missing landless-adventurer and puppet handling. Vanilla's Find Spouse applies again; the cheat
-# version is Force Betrothal (daddy_pika_arrange_marriage_inter).
+# version is Force Betrothal (skdp_daddy_pika_arrange_marriage_inter).
 

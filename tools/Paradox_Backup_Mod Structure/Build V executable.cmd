@@ -1,5 +1,7 @@
 @echo off
 setlocal
+cd /d "%~dp0"
+rem Optional: "Back up all mods.cmd" already rebuilds by itself when the source changes.
 v -prod -o "%~dp0backup_mods.exe" "%~dp0."
 set "build_exit_code=%errorlevel%"
 echo.

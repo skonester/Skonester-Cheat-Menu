@@ -1,0 +1,73 @@
+﻿
+namespace = skdp_information
+
+skdp_information.1 = {
+	type = character_event
+	title = skdp_daddy_pika_information
+	desc = skdp_information_desc
+	theme = default
+	left_portrait = {
+		character = scope:actor
+		animation = personality_bold
+	}
+	option = {
+		name = skdp_information.changelog.t
+		trigger_event = skdp_information.2
+	}
+	option = {
+		name = skdp_information.useful_tips.t
+		trigger_event = skdp_information.3
+	}
+	option = {
+		name = skdp_information.locations.t
+		trigger_event = skdp_information.4
+	}
+	option = {
+		name = skdp_CONFIRM_OKAY
+	}
+}
+
+skdp_information.2 = {
+	type = character_event
+	title = skdp_information.changelog.t
+	desc = skdp_information.changelog.d
+	theme = default
+	left_portrait = {
+		character = scope:actor
+		animation = personality_bold
+	}
+	option = {
+		name = skdp_CONFIRM_OKAY
+		trigger_event = skdp_information.1
+	}
+}
+
+skdp_information.3 = {
+	type = character_event
+	title = skdp_information.useful_tips.t
+	desc = skdp_information.useful_tips.d
+	theme = default
+	left_portrait = {
+		character = scope:actor
+		animation = personality_bold
+	}
+	option = {
+		name = skdp_CONFIRM_OKAY
+		trigger_event = skdp_information.1
+	}
+}
+
+skdp_information.4 = {
+	type = character_event
+	title = skdp_information.locations.t
+	desc = skdp_information.locations.d
+	theme = default
+	left_portrait = {
+		character = scope:actor
+		animation = personality_bold
+	}
+	option = {
+		name = skdp_CONFIRM_OKAY
+		trigger_event = skdp_information.1
+	}
+}

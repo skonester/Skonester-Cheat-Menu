@@ -129,11 +129,11 @@ zhuge_curry_interactions.2 = {
 	}
 	
 	option = {
-		name = dp_char_editor_forward
+		name = skdp_dp_char_editor_forward
 		trigger_event = zhuge_curry_interactions.3
 	}
 	option = {
-		name = dp_char_editor_backward
+		name = skdp_dp_char_editor_backward
 		trigger_event = zhuge_curry_interactions.1
 	}
 	
@@ -227,11 +227,11 @@ zhuge_curry_interactions.3 = {
 	}
 
 	option = {
-		name = dp_char_editor_forward
+		name = skdp_dp_char_editor_forward
 		trigger_event = zhuge_curry_interactions.4
 	}
 	option = {
-		name = dp_char_editor_backward
+		name = skdp_dp_char_editor_backward
 		trigger_event = zhuge_curry_interactions.2
 	}
 	
@@ -324,11 +324,11 @@ zhuge_curry_interactions.4 = {
 	}
 
 	option = {
-		name = dp_char_editor_forward
+		name = skdp_dp_char_editor_forward
 		trigger_event = zhuge_curry_interactions.5
 	}
 	option = {
-		name = dp_char_editor_backward
+		name = skdp_dp_char_editor_backward
 		trigger_event = zhuge_curry_interactions.3
 	}
 	
@@ -420,11 +420,11 @@ zhuge_curry_interactions.5 = {
 		trigger_event = zhuge_curry_interactions.5
 	}
 	option = {
-		name = dp_char_editor_forward
+		name = skdp_dp_char_editor_forward
 		trigger_event = zhuge_curry_interactions.6
 	}
 	option = {
-		name = dp_char_editor_backward
+		name = skdp_dp_char_editor_backward
 		trigger_event = zhuge_curry_interactions.4
 	}
 
@@ -516,11 +516,11 @@ zhuge_curry_interactions.6 = {
 		trigger_event = zhuge_curry_interactions.6
 	}
 	option = {
-		name = dp_char_editor_forward
+		name = skdp_dp_char_editor_forward
 		trigger_event = zhuge_curry_interactions.7
 	}
 	option = {
-		name = dp_char_editor_backward
+		name = skdp_dp_char_editor_backward
 		trigger_event = zhuge_curry_interactions.5
 	}
 
@@ -612,11 +612,11 @@ zhuge_curry_interactions.7 = {
 		trigger_event = zhuge_curry_interactions.7
 	}
 	option = {
-		name = dp_char_editor_forward
+		name = skdp_dp_char_editor_forward
 		trigger_event = zhuge_curry_interactions.8
 	}
 	option = {
-		name = dp_char_editor_backward
+		name = skdp_dp_char_editor_backward
 		trigger_event = zhuge_curry_interactions.6
 	}
 
@@ -708,11 +708,11 @@ zhuge_curry_interactions.8 = {
 		trigger_event = zhuge_curry_interactions.8
 	}
 	option = {
-		name = dp_char_editor_forward
+		name = skdp_dp_char_editor_forward
 		trigger_event = zhuge_curry_interactions.2
 	}
 	option = {
-		name = dp_char_editor_backward
+		name = skdp_dp_char_editor_backward
 		trigger_event = zhuge_curry_interactions.7
 	}
 

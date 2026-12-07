@@ -1,7 +1,7 @@
 ﻿l_russian:
-  trait_boost_stats:0 "Усиление всех характеристик"
-  trait_boost_stats_desc:0 "Увеличивает все параметры на 50."
-  trait_boost_stats_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] — легендарная личность, одарённая исключительными качествами."
+  trait_skdp_boost_stats:0 "Усиление всех характеристик"
+  trait_skdp_boost_stats_desc:0 "Увеличивает все параметры на 50."
+  trait_skdp_boost_stats_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] — легендарная личность, одарённая исключительными качествами."
 
   trait_boost_hufu:0 "Подъём императорской власти"
   trait_boost_hufu_desc:0 "Ценой собственной жизни этот персонаж обуздал силы неба и земли, чтобы сделать решения императора мудрее, обеспечив порядок, стабильность и процветание государства."

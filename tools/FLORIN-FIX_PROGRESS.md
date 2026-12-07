@@ -1,5 +1,60 @@
 # CK3 1.21 repair progress
 
+## Where we stand (2026-12-06, pre-Steam upload)
+
+**Status: ready to upload as `12.06.26-Florin2` (supported_version `1.21.*`).** The last error-log check ran with only Skonester Cheat Menu Gold enabled (run at 18:40). It logged 2,921 records. None come from this session's work, and no file in the mod fails to load.
+
+**Done this session (all confirmed clean in that log):**
+- **Grant New Grounds for Building:** it now adds a district slot (`skonester_extra_district_slot`), because 1.21 removed the vanilla `extra_building_slot` modifier.
+- **The Blessed Seven Works:** rewritten for 1.21 districts. It fills free district and building slots, then upgrades every chain.
+- **Tooltips:** Undertake Great Works, Blessed Seven and Max All Buildings no longer print dozens of "8 times" lines. Each shows one summary line instead.
+- **X1_modifier (Sovereign's Reach) and X2_modifier (Great Works):** expanded with the 1.20/1.21 systems: districts and province size, merchants and trade routes, the church, governors, taxes and capital growth. Every key was checked against the 1.21 modifier dump.
+- **Localization:**
+  - All 1.2x text now lives in `localization/<lang>/skonester_florinupdate_l_<lang>.yml`. Keys that another mod or vanilla also defines live in `localization/replace/<lang>/skonester_florinupdate_replace_l_<lang>.yml`. That covers the `MOD_CONSTRUCTION_*` aliases that 1.21 renamed, and `UNCATEGORIZED_ACTIONS`.
+  - Five languages are covered. Turkish uses English text because CK3 has no official Turkish.
+- **Small cleanups:**
+  - Removed a duplicate `desc` in titular events 1010/1020.
+  - Commented out the trait categories `intrigue` and `stewardship`, which 1.21 rejects.
+  - Added a BOM to `sol_casus_belli_groups.txt`.
+  - Added `ai_check_interval = 0` to the six X decisions.
+- **Removed the bundled Great Ming files** `common/on_action/GM_value_on_action.txt` and `common/on_action/yan_on_action.txt` (user decision, 2026-12-06).
+  - **What they were:** copied pieces of the Great Ming (变身大明) mod's own on_action code, not Skonester features.
+  - **Why they were dead:** they hooked about 75 Great Ming routines into vanilla events. About 65 of those weren't defined in Skonester, and none of the 10 event namespaces they fired existed in it.
+  - **What they cost:** `yongsheng_xiuzheng` ran every year in every game and failed on Great Ming's missing characters. They caused about 390 lines of the solo log.
+  - **Collision risk:** they could replace or double up the real Great Ming mod's files, and some of the copied rules were switched off (`always = no`).
+  - **Safe to remove:** nothing else in the mod called them.
+  - **Backups:** `skonester_compat_patch/compat_scan/backup_post_skdp_fixes/common/on_action/`.
+  - **Still kept:** Skonester's own Daming/Orient/AGOT compat features. They check whether those mods are loaded and stay hidden otherwise (`skonester_compat_triggers.txt`, government-reform events, Daming government menu, Orient tabs, AGOT tradition lists).
+  - **Earlier rule overridden:** this overrides the "preserve optional Daming references" rule below for these two files only.
+  - **Verified** (solo run, 18:51): **2,534 records, down from 2,921.** Zero lines reference either file or their handlers. There are no new parse, unknown-effect or unknown-trigger errors, and every earlier fix is still clean. **Final pre-upload log: pass.**
+- **Game rules:** the Custom Traits rule (`skonester_custom_traits`) was audited. It's defined once, every trait goes through one shared condition, its guard only adds to vanilla's on_action lists, and it has text in all five languages. No game rule logs an error.
+
+**Known, accepted noise in the solo log (not bugs to fix before upload):**
+- **Variables and flags (~1,300):** the engine's analyzer reports "variable/flag set but never used" (and the reverse).
+- **Unused DP modifiers (568):** the DP modifier catalog defines them by name; they're applied on demand.
+- **Optional-mod references:** Daming, Orient and AGOT titles, traits, governments and events in the compat features. They only matter when those mods are loaded. This was about 550 lines before the Great Ming files were removed; most of the ~390 lines from those two files fall into this group, so expect noticeably fewer on the next run.
+- **`skonester_extra_building_slot` "unused":** kept on purpose so saves from earlier testing still load.
+- **One duplicate key,** `strong_test_hook` (zhuge interaction loc vs `hook_types_l_english.yml`), which is cosmetic.
+
+**Before uploading:**
+- **mod1/tools:** whatever sits in `mod1/` ships to Steam. `mod1/tools/` still holds the dev docs, the `Paradox_Backup_Mod Structure` scripts and `ck3-language-support-2.2.0.vsix` (about 1.9 MB). Move it outside the mod folder before uploading.
+- **Coalition patch:** it now carries `compat_scan/` (about 8.4 MB of scripts, backups and baselines) and `gameplan.md`. Move those out too before uploading the patch.
+- **Dead links:** the links below to `batch-01/`, `remaining-review/`, `current-error-inventory/` and `portrait-framing-review.md` no longer resolve; those folders aren't in `mod1/tools/` any more.
+
+**In-game checks still worth one look:**
+- Grant New Grounds adds a district slot.
+- Undertake Great Works shows one summary line.
+- X1 and X2 tooltips show names.
+- The DP construction-speed option shows its label.
+
+**Deferred:**
+- Sleek's own `extra_building_slot` reference (offer a fix through the coalition patch).
+- Gameplan Phase 5/7 (readme compatibility section, patch version bump).
+- Phase 6 third-party items.
+- The older queued parts 11–12 below, now mostly superseded by the log-driven cleanup.
+
+---
+
 Work proceeds one numbered part at a time, with a fresh in-game error-log checkpoint after every two parts, as requested. Additional issues found during verification will receive their own numbered parts when needed. A part marked implemented still needs the batch's runtime check.
 
 ## Parts and checkpoints

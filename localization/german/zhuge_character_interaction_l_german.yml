@@ -31,8 +31,8 @@
  zhuge_buff_05_delete01_tt:0 "500 Ruhm entfernen."
  zhuge_buff_05_delete02_tt:0 "Ruhm auf null zurücksetzen."
 
- daddy_pika_add_strong_hook:0 "Starkes Druckmittel erhalten"
- daddy_pika_add_strong_hook_desc:0 "Erringe ein mächtiges Druckmittel über diese Person – eine verborgene Kette, unsichtbar und doch unzerbrechlich."
+ skdp_daddy_pika_add_strong_hook:0 "Starkes Druckmittel erhalten"
+ skdp_daddy_pika_add_strong_hook_desc:0 "Erringe ein mächtiges Druckmittel über diese Person – eine verborgene Kette, unsichtbar und doch unzerbrechlich."
 
  strong_test_hook:0 "Göttliche Bindung"
  strong_hook:0 "Göttliche Bindung"

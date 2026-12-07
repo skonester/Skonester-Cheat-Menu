@@ -193,8 +193,8 @@ change_sansi_government = {
 
     title = change_sansi_government
     desc = change_sansi1_desc
-    selection_tooltip = change_govt_tt
-    confirm_text = CONFIRM_OKAY
+    selection_tooltip = skdp_change_govt_tt
+    confirm_text = skdp_CONFIRM_OKAY
 
 	decision_group_type = skonester_realm_tools
 

@@ -1599,11 +1599,11 @@ zhuge_lifexp_all_xp = {
                         has_character_flag = wanderer_effect
 					}
 				}
-				lifestyle_martial_present_no_effect = yes
-				lifestyle_diplomacy_present_no_effect = yes
-				lifestyle_steward_present_no_effect = yes
-				lifestyle_intrigue_present_no_effect = yes
-				lifestyle_learning_present_no_effect = yes
+				skdp_lifestyle_martial_present_no_effect = yes
+				skdp_lifestyle_diplomacy_present_no_effect = yes
+				skdp_lifestyle_steward_present_no_effect = yes
+				skdp_lifestyle_intrigue_present_no_effect = yes
+				skdp_lifestyle_learning_present_no_effect = yes
                 lifestyle_wanderer_present_no_effect = yes
 
 				remove_character_flag = martial_effect
@@ -1614,11 +1614,11 @@ zhuge_lifexp_all_xp = {
                 remove_character_flag = wanderer_effect
 			}
 			else = {
-				lifestyle_martial_present_effect = yes
-				lifestyle_diplomacy_present_effect = yes
-				lifestyle_steward_present_effect = yes
-				lifestyle_intrigue_present_effect = yes
-				lifestyle_learning_present_effect = yes
+				skdp_lifestyle_martial_present_effect = yes
+				skdp_lifestyle_diplomacy_present_effect = yes
+				skdp_lifestyle_steward_present_effect = yes
+				skdp_lifestyle_intrigue_present_effect = yes
+				skdp_lifestyle_learning_present_effect = yes
                 lifestyle_wanderer_present_effect = yes
 
 				add_character_flag = martial_effect

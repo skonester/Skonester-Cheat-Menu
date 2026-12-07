@@ -854,7 +854,6 @@ blood_knight_1 = {
 	physical = yes
 	
 	genetic = no
-	good = yes
 	
 	level = 1
 	group = blood_knight
@@ -904,7 +903,6 @@ blood_knight_2 = {
 	physical = yes
 	
 	genetic = no
-	good = yes
 	
 	level = 2
 	group = blood_knight
@@ -954,7 +952,6 @@ blood_knight_3 = {
 	physical = yes
 	
 	genetic = no
-	good = yes
 	
 	no_prowess_loss_from_age = yes
 	level = 3
@@ -1005,7 +1002,6 @@ blood_knight_4 = {
 	physical = yes
 	
 	genetic = no
-	good = yes
 	no_prowess_loss_from_age = yes
 	
 	level = 4

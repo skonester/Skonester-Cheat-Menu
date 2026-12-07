@@ -1,0 +1,10 @@
+﻿l_russian:
+ # Skonester Florin update: keys that another loaded mod (e.g. Cheat Menu Reforged) or vanilla also defines.
+ # Kept in replace/ so they override silently instead of logging "Duplicate localization key".
+ # --- Keys vanilla 1.21 renamed (MOD_CONSTRUCTION_* -> MOD_BUILDING_CONSTRUCTION_*); old DP menu still uses them ---
+ MOD_CONSTRUCTION_SPEED: "$MOD_BUILDING_CONSTRUCTION_SPEED$"
+ MOD_CONSTRUCTION_GOLD_COST: "$MOD_BUILDING_CONSTRUCTION_GOLD_COST$"
+ MOD_CONSTRUCTION_PIETY_COST: "$MOD_BUILDING_CONSTRUCTION_PIETY_COST$"
+ MOD_CONSTRUCTION_PRESTIGE_COST: "$MOD_BUILDING_CONSTRUCTION_PRESTIGE_COST$"
+ # Vanilla interaction-menu category name, renamed to the Skonester menu
+ UNCATEGORIZED_ACTIONS:0 "Меню читов Skonester"

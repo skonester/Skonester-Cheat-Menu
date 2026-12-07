@@ -1,0 +1,32 @@
+﻿l_german:
+ # ===== Skonester Florin update (CK3 1.20 / 1.21) =====
+ # Translations welcome: entries below are English where no official text exists.
+
+ MOD_RANDOM_ADVANTAGE: "[command_modifier_i|E]Random [advantage|E]"
+
+ # --- Building slots (Grant New Grounds for Building) ---
+ skonester_extra_district_slot: "$MOD_DISTRICT_SLOT_ADD$"
+ skonester_extra_building_slot: "$MOD_BUILDING_SLOT_ADD$"
+
+ # --- Vanilla 1.21 ships upgrade_this_building without effect text ---
+ upgrade_this_building_global: "The [building|E] is upgraded to its next level"
+ upgrade_this_building_global_past: "The [building|E] was upgraded to its next level"
+ upgrade_this_building_first: "$upgrade_this_building_global$"
+ upgrade_this_building_third: "$upgrade_this_building_global$"
+ upgrade_this_building_first_past: "$upgrade_this_building_global_past$"
+ upgrade_this_building_third_past: "$upgrade_this_building_global_past$"
+
+ # --- X modifiers ---
+ X_modifier: "Sovereign's Mandate"
+ X_modifier_desc: "Total control of the realm: loyal subjects, full county control and near-endless life."
+ X1_modifier: "Sovereign's Reach"
+ X1_modifier_desc: "Faster armies and construction, plus boosts to trade, merchants, the church, governors, taxes, and your capital's growth."
+ X2_modifier: "Great Works"
+ X2_modifier_desc: "This holding grows to its greatest size: more district and building slots, quick and cheap construction, higher taxes and trade, and none of the usual big-province penalties."
+ X_hospitals: "Great Hospitals"
+ X_hospitals_desc: "Strong protection against epidemics."
+
+ # Decision tooltips (hide the "8 times" upgrade loops)
+ X_build_upgrade_tt: "Jedes [building|E] in deinen Burg-, Stadt- und Tempelbesitzen wird auf die höchste verfügbare Stufe ausgebaut."
+ pcm_b_lucky_7_sub_realm_decision_effect_tt: "Jeder Besitz in deinem Reich füllt seine freien [standard_district|E]- und [building|E]-Plätze und baut dann jedes [building|E] auf die höchste verfügbare Stufe aus."
+ pcm_b_max_all_buildings_sub_realm_decision_effect_tt: "Jedes [building|E] in deinem Reich wird auf die höchste verfügbare Stufe ausgebaut."

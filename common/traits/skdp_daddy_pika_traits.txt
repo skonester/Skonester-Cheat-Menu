@@ -1,0 +1,173 @@
+﻿skdp_nnn_challenger = {
+	icon = "nnn_challenger.dds"
+	index = 9103
+	
+	fertility = 10.0
+	health = 15.0
+	
+	monthly_lifestyle_xp_gain_mult = 0.5
+	
+	genetic = no
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_skdp_nnn_challenger_desc
+			}
+			desc = trait_skdp_nnn_challenger_character_desc
+		}
+	}
+}
+
+skdp_build_speed_cheat = {
+	icon = "build_speed_cheat.dds"
+	index = 9102
+
+	build_speed = -100
+	
+	genetic = no
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_skdp_build_speed_cheat_desc
+			}
+			desc = trait_skdp_build_speed_cheat_character_desc
+		}
+	}
+}
+
+skdp_stress_gain_remove = {
+	icon = "stress_gain_remove.dds"
+	index = 9104
+
+	stress_gain_mult = -1
+	
+	genetic = no
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_skdp_stress_gain_remove_desc
+			}
+			desc = trait_skdp_stress_gain_remove_character_desc
+		}
+	}
+}
+
+skdp_tyranny_gain_remove = {
+	icon = "tyranny_gain_remove.dds"
+	index = 9105
+
+	tyranny_gain_mult = -1
+	
+	genetic = no
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_skdp_tyranny_gain_remove_desc
+			}
+			desc = trait_skdp_tyranny_gain_remove_character_desc
+		}
+	}
+}
+
+skdp_boost_stats = {
+	icon = "boost_stats.dds"
+	index = 9101
+
+	prowess = 50
+	diplomacy = 50
+	stewardship = 50
+	martial = 50
+	intrigue = 50
+	learning = 50
+	legitimacy_gain_mult = 3                   # 正统性增益倍率
+	epidemic_resistance = 100                  # 免疫瘟疫
+	monthly_influence_mult = 1
+	
+	genetic = no
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_skdp_boost_stats_desc
+			}
+			desc = trait_skdp_boost_stats_character_desc
+		}
+	}
+}
+
+skdp_100_stat_man = {
+	icon = "100_stat_man.dds" #献给 spiff
+	index = 9100
+
+	prowess = 100
+	diplomacy = 100
+	stewardship = 100
+	martial = 100
+	intrigue = 100
+	learning = 100
+	legitimacy_gain_mult = 3          # 正统性增益倍率
+	epidemic_resistance = 100         # 免疫瘟疫
+	monthly_influence_mult = 1
+	
+	genetic = no
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_skdp_100_stat_man_desc
+			}
+			desc = trait_skdp_100_stat_man_character_desc
+		}
+	}
+}
+
+zg_buxiu = {
+	index = 410
+
+	immortal = yes
+	flag = is_immortal
+	flag = immortal_visuals
+	flag = immortal_fertility
+	flag = immortal_incapability
+	long_reign_bonus_mult = 1
+	no_prowess_loss_from_age = yes
+	
+	#测试
+
+
+	genetic = no
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_zg_buxiu_desc
+			}
+			desc = trait_zg_buxiu_character_desc
+		}
+	}
+}

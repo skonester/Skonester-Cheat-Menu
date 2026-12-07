@@ -183,7 +183,7 @@ ch_convert_holding_to_nomad_decision = {
 
 	title = ch_convert_holding_to_nomad_title
 	desc = ch_convert_holding_to_nomad_desc
-	confirm_text = CONFIRM_OKAY
+	confirm_text = skdp_CONFIRM_OKAY
 	selection_tooltip = ch_convert_holding_to_nomad_tt
 
 	ai_check_interval = 0
@@ -254,7 +254,7 @@ ch_convert_holding_to_tribal_decision = {
 	
 	title = ch_convert_holding_to_tribal_title
 	desc = ch_convert_holding_to_tribal_desc
-	confirm_text = CONFIRM_OKAY
+	confirm_text = skdp_CONFIRM_OKAY
 	selection_tooltip = ch_convert_holding_to_tribal_tt
 	
 	ai_check_interval = 0
@@ -333,7 +333,7 @@ ch_convert_holding_to_temple_citadel_decision = {
 	
 	title = ch_convert_holding_to_temple_citadel_title
 	desc = ch_convert_holding_to_temple_citadel_desc
-	confirm_text = CONFIRM_OKAY
+	confirm_text = skdp_CONFIRM_OKAY
 	selection_tooltip = ch_convert_holding_to_temple_citadel_tt
 	
 	ai_check_interval = 0

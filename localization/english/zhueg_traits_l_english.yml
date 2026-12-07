@@ -1,7 +1,7 @@
 ﻿l_english:
-  trait_boost_stats:0 "Boost All Stats"
-  trait_boost_stats_desc:0 "Increase all attributes by 50."
-  trait_boost_stats_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a legendary figure endowed with extraordinary attributes."
+  trait_skdp_boost_stats:0 "Boost All Stats"
+  trait_skdp_boost_stats_desc:0 "Increase all attributes by 50."
+  trait_skdp_boost_stats_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a legendary figure endowed with extraordinary attributes."
   
   trait_boost_hufu:0 "Imperial Authority Boost"
   trait_boost_hufu_desc:0 "At the cost of his own life, harness the natural power of heaven and earth to make the emperor's decisions wiser, ensuring that the state's affairs are orderly, stable, and prosperous."

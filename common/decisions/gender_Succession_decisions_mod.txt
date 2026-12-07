@@ -3,7 +3,7 @@
     title = gender_Succession_events_mod_decision_title
     desc = gender_Succession_events_mod_decision_desc
     selection_tooltip = gender_Succession_events_mod_decision_tt
-    confirm_text = CONFIRM_OKAY
+    confirm_text = skdp_CONFIRM_OKAY
 
     decision_group_type = skonester_realm_tools
 
@@ -25,7 +25,7 @@ change_Realm_succession_law_mod_decision = {
     title = change_Realm_succession_law_mod_decision_title
     desc = change_Realm_succession_law_mod_decision_desc
     selection_tooltip = change_Realm_succession_law_mod_decision_tt
-    confirm_text = CONFIRM_OKAY
+    confirm_text = skdp_CONFIRM_OKAY
 
     decision_group_type = skonester_realm_tools
 
@@ -54,15 +54,15 @@ change_Realm_succession_law_mod_decision = {
     ai_will_do = 0
 }
 
-change_succession_single = {
+skdp_change_succession_single = {
     picture = {
 		reference = "gfx/interface/illustrations/decisions/cheat_tab.dds"
 	}
 
-    title = change_suc_old
-    desc = change_suc_desc
-    selection_tooltip = change_suc_tt
-    confirm_text = CONFIRM_OKAY
+    title = skdp_change_suc_old
+    desc = skdp_change_suc_desc
+    selection_tooltip = skdp_change_suc_tt
+    confirm_text = skdp_CONFIRM_OKAY
 
 	decision_group_type = skonester_realm_tools
 
@@ -91,15 +91,15 @@ change_succession_single = {
     ai_will_do = 0
 }
 
-change_succession_single_youngest = {
+skdp_change_succession_single_youngest = {
     picture = {
 		reference = "gfx/interface/illustrations/decisions/cheat_tab.dds"
 	}
 
-    title = change_suc_young
-    desc = change_suc_desc
-    selection_tooltip = change_suc_tt
-    confirm_text = CONFIRM_OKAY
+    title = skdp_change_suc_young
+    desc = skdp_change_suc_desc
+    selection_tooltip = skdp_change_suc_tt
+    confirm_text = skdp_CONFIRM_OKAY
 
 	decision_group_type = skonester_realm_tools
 
@@ -128,15 +128,15 @@ change_succession_single_youngest = {
     ai_will_do = 0
 }
 
-convert_religion = {
+skdp_convert_religion = {
     picture = {
 		reference = "gfx/interface/illustrations/decisions/cheat_tab.dds"
 	}
 
-    title = conv_realm_religion_tt
-    desc = convert_realm_desc
-    selection_tooltip = are_you_sure_tt
-    confirm_text = "CONFIRM_OKAY"
+    title = skdp_conv_realm_religion_tt
+    desc = skdp_convert_realm_desc
+    selection_tooltip = skdp_are_you_sure_tt
+    confirm_text = "skdp_CONFIRM_OKAY"
 
 	decision_group_type = skonester_realm_tools
 
@@ -157,15 +157,15 @@ convert_religion = {
     ai_check_interval = 0
 }
 
-convert_culture = {
+skdp_convert_culture = {
     picture = {
 		reference = "gfx/interface/illustrations/decisions/cheat_tab.dds"
 	}
 
-    title = conv_realm_culture_tt
-    desc = convert_realm_desc
-    selection_tooltip = are_you_sure_tt
-    confirm_text = "CONFIRM_OKAY"
+    title = skdp_conv_realm_culture_tt
+    desc = skdp_convert_realm_desc
+    selection_tooltip = skdp_are_you_sure_tt
+    confirm_text = "skdp_CONFIRM_OKAY"
 
 	decision_group_type = skonester_realm_tools
 
@@ -186,15 +186,15 @@ convert_culture = {
     ai_check_interval = 0
 }
 
-realm_control = {
+skdp_realm_control = {
     picture = {
 		reference = "gfx/interface/illustrations/decisions/cheat_tab.dds"
 	}
 
-    title = max_realm_control_TT
-    desc = max_realm_desc
-    selection_tooltip = are_you_sure_tt
-    confirm_text = "CONFIRM_OKAY"
+    title = skdp_max_realm_control_TT
+    desc = skdp_max_realm_desc
+    selection_tooltip = skdp_are_you_sure_tt
+    confirm_text = "skdp_CONFIRM_OKAY"
 
 	decision_group_type = skonester_realm_tools
 
@@ -218,9 +218,9 @@ realm_development = {
     }
 
     title = max_realm_development_TT
-    desc = max_realm_desc
-    selection_tooltip = are_you_sure_tt
-    confirm_text = "CONFIRM_OKAY"
+    desc = skdp_max_realm_desc
+    selection_tooltip = skdp_are_you_sure_tt
+    confirm_text = "skdp_CONFIRM_OKAY"
 
     decision_group_type = skonester_realm_tools
 

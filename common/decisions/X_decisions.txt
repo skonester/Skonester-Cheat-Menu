@@ -10,6 +10,7 @@
         add_character_modifier = { modifier = X1_modifier }
     }
     ai_will_do = { base = 0 }
+    ai_check_interval = 0
 }
 
 # CK3 1.20 cleanup: `limit` isn't valid inside any_* triggers (conditions go straight in the block), and
@@ -58,82 +59,91 @@ X_build = {
                     add_province_modifier = X2_modifier
                 }
             }
-            every_in_de_jure_hierarchy = {
-                limit = {
-                    tier = tier_barony
-                    title_province = {
-                        OR = {
-                            has_building = castle_01
-                            has_building = castle_02
-                            has_building = castle_03
-                            has_building = castle_04
+        }
+        # Tooltip: the upgrade loops below use while/count = 8, which CK3 prints as
+        # dozens of "8 times" lines. Hide them and show one summary line instead.
+        custom_tooltip = X_build_upgrade_tt
+        hidden_effect = {
+            every_held_title = {
+                limit = { tier = tier_county }
+                every_in_de_jure_hierarchy = {
+                    limit = {
+                        tier = tier_barony
+                        title_province = {
+                            OR = {
+                                has_building = castle_01
+                                has_building = castle_02
+                                has_building = castle_03
+                                has_building = castle_04
+                            }
                         }
                     }
-                }
-                title_province = {
-                    skonester_121_max_castle_effect = yes
-                    skonester_121_max_hospices_effect = yes
-                    skonester_121_max_watermills_effect = yes
-                    skonester_121_max_windmills_effect = yes
-                    skonester_121_max_common_tradeport_effect = yes
-                    skonester_121_max_guild_halls_effect = yes
-                    skonester_121_max_orchards_effect = yes
-                    skonester_121_max_farm_estates_effect = yes
-                    skonester_121_max_hill_farms_effect = yes
-                    skonester_121_max_smiths_effect = yes
-                }
-            }
-            every_in_de_jure_hierarchy = {
-                limit = {
-                    tier = tier_barony
                     title_province = {
-                        OR = {
-                            has_building = city_01
-                            has_building = city_02
-                            has_building = city_03
-                            has_building = city_04
-                        }
+                        skonester_121_max_castle_effect = yes
+                        skonester_121_max_hospices_effect = yes
+                        skonester_121_max_watermills_effect = yes
+                        skonester_121_max_windmills_effect = yes
+                        skonester_121_max_common_tradeport_effect = yes
+                        skonester_121_max_guild_halls_effect = yes
+                        skonester_121_max_orchards_effect = yes
+                        skonester_121_max_farm_estates_effect = yes
+                        skonester_121_max_hill_farms_effect = yes
+                        skonester_121_max_smiths_effect = yes
                     }
                 }
-                title_province = {
-                    skonester_121_max_city_effect = yes
-                    skonester_121_max_hospices_effect = yes
-                    skonester_121_max_watermills_effect = yes
-                    skonester_121_max_windmills_effect = yes
-                    skonester_121_max_common_tradeport_effect = yes
-                    skonester_121_max_guild_halls_effect = yes
-                    skonester_121_max_orchards_effect = yes
-                    skonester_121_max_farm_estates_effect = yes
-                    skonester_121_max_hill_farms_effect = yes
-                }
-            }
-            every_in_de_jure_hierarchy = {
-                limit = {
-                    tier = tier_barony
-                    title_province = {
-                        OR = {
-                            has_building = temple_01
-                            has_building = temple_02
-                            has_building = temple_03
-                            has_building = temple_04
+                every_in_de_jure_hierarchy = {
+                    limit = {
+                        tier = tier_barony
+                        title_province = {
+                            OR = {
+                                has_building = city_01
+                                has_building = city_02
+                                has_building = city_03
+                                has_building = city_04
+                            }
                         }
                     }
+                    title_province = {
+                        skonester_121_max_city_effect = yes
+                        skonester_121_max_hospices_effect = yes
+                        skonester_121_max_watermills_effect = yes
+                        skonester_121_max_windmills_effect = yes
+                        skonester_121_max_common_tradeport_effect = yes
+                        skonester_121_max_guild_halls_effect = yes
+                        skonester_121_max_orchards_effect = yes
+                        skonester_121_max_farm_estates_effect = yes
+                        skonester_121_max_hill_farms_effect = yes
+                    }
                 }
-                title_province = {
-                    skonester_121_max_temple_effect = yes
-                    skonester_121_max_hospices_effect = yes
-                    skonester_121_max_watermills_effect = yes
-                    skonester_121_max_windmills_effect = yes
-                    skonester_121_max_common_tradeport_effect = yes
-                    skonester_121_max_guild_halls_effect = yes
-                    skonester_121_max_orchards_effect = yes
-                    skonester_121_max_farm_estates_effect = yes
-                    skonester_121_max_hill_farms_effect = yes
+                every_in_de_jure_hierarchy = {
+                    limit = {
+                        tier = tier_barony
+                        title_province = {
+                            OR = {
+                                has_building = temple_01
+                                has_building = temple_02
+                                has_building = temple_03
+                                has_building = temple_04
+                            }
+                        }
+                    }
+                    title_province = {
+                        skonester_121_max_temple_effect = yes
+                        skonester_121_max_hospices_effect = yes
+                        skonester_121_max_watermills_effect = yes
+                        skonester_121_max_windmills_effect = yes
+                        skonester_121_max_common_tradeport_effect = yes
+                        skonester_121_max_guild_halls_effect = yes
+                        skonester_121_max_orchards_effect = yes
+                        skonester_121_max_farm_estates_effect = yes
+                        skonester_121_max_hill_farms_effect = yes
+                    }
                 }
             }
         }
     }
     ai_will_do = { base = 0 }
+    ai_check_interval = 0
 }
 
 X_city = {
@@ -232,6 +242,7 @@ X_city = {
         }
     }
     ai_will_do = { base = 0 }
+    ai_check_interval = 0
 }
 
 X_temple = {
@@ -323,6 +334,7 @@ X_temple = {
         }
     }
     ai_will_do = { base = 0 }
+    ai_check_interval = 0
 }
 
 X_castle = {
@@ -410,6 +422,7 @@ X_castle = {
         }
     }
     ai_will_do = { base = 0 }
+    ai_check_interval = 0
 }
 
 X_unify = {
@@ -464,4 +477,5 @@ X_unify = {
         }
     }
     ai_will_do = { base = 0 }
+    ai_check_interval = 0
 }

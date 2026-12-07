@@ -1,0 +1,9 @@
+﻿l_english:
+ # Char-editor option labels; the vanilla MOD_* keys they used were removed in CK3 1.21.
+ skdp_opt_county_opinion_add:0 "County Opinion"
+ skdp_opt_county_opinion_different_faith_mult:0 "Different Faith County Opinion"
+ skdp_opt_tax_mult:0 "Tax"
+ skdp_opt_monthly_development_growth_factor:0 "Development Growth Factor"
+ skdp_opt_monthly_development_growth:0 "Monthly Development Growth"
+ skdp_opt_capital_monthly_development_growth_add:0 "Capital Development Growth"
+ skdp_opt_monthly_county_control_growth:0 "Monthly Control Growth"

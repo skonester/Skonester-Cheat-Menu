@@ -1,7 +1,7 @@
 ﻿#角色编辑器 Thanks to Zhuge for all his work editing this
-daddy_pika_edit_character = {
+skdp_daddy_pika_edit_character = {
     category = interaction_category_uncategorized
-    desc = daddy_pika_edit_character_desc
+    desc = skdp_daddy_pika_edit_character_desc
     common_interaction = yes
     needs_recipient_to_open = no
 	icon = legend
@@ -25,15 +25,15 @@ daddy_pika_edit_character = {
         }
         scope:actor = {
             save_scope_as = char_editor_actor
-            trigger_event = dp_char_editor.1000
+            trigger_event = skdp_char_editor.1000
         }
     }
 }
 
 #货币菜单
-daddy_pika_character_currency_menu = {
+skdp_daddy_pika_character_currency_menu = {
     category = interaction_category_uncategorized
-    desc = daddy_pika_character_currency_menu_desc
+    desc = skdp_daddy_pika_character_currency_menu_desc
     common_interaction = yes
 	icon = icon_gold
 	interface_priority = 10994
@@ -55,15 +55,15 @@ daddy_pika_character_currency_menu = {
             save_scope_as = currency_scope
         }
         scope:actor = {
-            trigger_event = dp_char_interactions.10
+            trigger_event = skdp_char_interactions.10
         }
     }
 }
 
 #角色生成器
-daddy_pika_character_spawner = {
+skdp_daddy_pika_character_spawner = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_character_spawner_desc
+	desc = skdp_daddy_pika_character_spawner_desc
 	common_interaction = yes
 	icon = legend
 	interface_priority = 10999
@@ -86,15 +86,15 @@ daddy_pika_character_spawner = {
 		}
 		scope:actor = {
 			add_character_flag = char_numb_1
-			trigger_event = char_spawner.1
+			trigger_event = skdp_char_spawner.1
 		}
 	}
 }
 
-daddy_pika_change_character = {
+skdp_daddy_pika_change_character = {
 	category = interaction_category_uncategorized
 	interface_priority = 10988
-	desc = daddy_pika_change_character_desc
+	desc = skdp_daddy_pika_change_character_desc
 	common_interaction = yes
 	icon = legend
 	
@@ -126,10 +126,10 @@ daddy_pika_change_character = {
 	ai_will_do = 0
 }
 
-daddy_pika_change_religion = {
+skdp_daddy_pika_change_religion = {
 	category = interaction_category_uncategorized
 	interface_priority = 5997
-	desc = daddy_pika_change_religion_desc
+	desc = skdp_daddy_pika_change_religion_desc
 	common_interaction = yes
 	icon = legend
 	
@@ -156,10 +156,10 @@ daddy_pika_change_religion = {
 	ai_will_do = 0
 }
 
-daddy_pika_change_culture = {
+skdp_daddy_pika_change_culture = {
 	category = interaction_category_uncategorized
 	interface_priority = 5999
-	desc = daddy_pika_change_culture_desc
+	desc = skdp_daddy_pika_change_culture_desc
 	common_interaction = yes
 	icon = legend
 	
@@ -186,10 +186,10 @@ daddy_pika_change_culture = {
 	ai_will_do = 0
 }
 
-daddy_pika_change_dynasty = {
+skdp_daddy_pika_change_dynasty = {
 	category = interaction_category_uncategorized
 	interface_priority = 8986
-	desc = daddy_pika_change_dynasty_desc
+	desc = skdp_daddy_pika_change_dynasty_desc
 	common_interaction = yes
 	icon = legend
 
@@ -216,7 +216,7 @@ daddy_pika_change_dynasty = {
 	ai_will_do = 0
 }
 
-daddy_pika_char_modify_vassal_contract_inter = {
+skdp_daddy_pika_char_modify_vassal_contract_inter = {
 	special_interaction = liege_modify_vassal_contract
 	interface = modify_vassal_contract
 	category = interaction_category_uncategorized
@@ -225,7 +225,7 @@ daddy_pika_char_modify_vassal_contract_inter = {
 	icon = legend
 
 	send_name = "modify_vassal_contract_interaction_SEND"
-	desc = daddy_pika_char_modify_vassal_contract_inter_desc
+	desc = skdp_daddy_pika_char_modify_vassal_contract_inter_desc
 
 	force_notification = yes
 	notification_text = MODIFY_VASSAL_CONTRACT_NOTIFICATION_TO_VASSAL
@@ -277,7 +277,7 @@ daddy_pika_char_modify_vassal_contract_inter = {
 	}
 }
 
-daddy_pika_vassal_mod_vassal_contract_inter = {
+skdp_daddy_pika_vassal_mod_vassal_contract_inter = {
 	special_interaction = liege_modify_vassal_contract
 	interface = modify_vassal_contract
 	category = interaction_category_uncategorized
@@ -286,7 +286,7 @@ daddy_pika_vassal_mod_vassal_contract_inter = {
 	icon = icon_contract_modification_single
 
 	send_name = "modify_vassal_contract_interaction_SEND"
-	desc = daddy_pika_char_modify_vassal_contract_inter_desc
+	desc = skdp_daddy_pika_char_modify_vassal_contract_inter_desc
 
 	force_notification = yes
 	notification_text = MODIFY_VASSAL_CONTRACT_NOTIFICATION_TO_LIEGE
@@ -356,7 +356,7 @@ daddy_pika_vassal_mod_vassal_contract_inter = {
 	}
 }
 
-daddy_pika_arrange_marriage_inter = {
+skdp_daddy_pika_arrange_marriage_inter = {
 	category = interaction_category_uncategorized
 	common_interaction = no
 	auto_accept = yes
@@ -562,9 +562,9 @@ daddy_pika_arrange_marriage_inter = {
 
 }
 #离婚
-divorce_character_cheat = {
+skdp_divorce_character_cheat = {
 	category = interaction_category_uncategorized
-	desc = divorce_character_cheat_desc
+	desc = skdp_divorce_character_cheat_desc
 	common_interaction = no
 	icon = legend
 
@@ -600,9 +600,9 @@ divorce_character_cheat = {
 	}
 }
 #指定为继承人
-daddy_pika_designate_heir = {
+skdp_daddy_pika_designate_heir = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_designate_heir_desc
+	desc = skdp_daddy_pika_designate_heir_desc
 	common_interaction = no
 	interface_priority = 8995
 	icon = legend
@@ -633,9 +633,9 @@ daddy_pika_designate_heir = {
 	ai_will_do = 0
 }
 
-daddy_pika_adopt_m = {
+skdp_daddy_pika_adopt_m = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_adopt
+	desc = skdp_daddy_pika_adopt
 	common_interaction = no
 	icon = legend
 	interface_priority = 8997
@@ -670,10 +670,10 @@ daddy_pika_adopt_m = {
 	ai_will_do = 0
 }
 
-daddy_pika_adopt_f = {
+skdp_daddy_pika_adopt_f = {
 	category = interaction_category_uncategorized
 	interface_priority = 8998
-	desc = daddy_pika_adopt
+	desc = skdp_daddy_pika_adopt
 	common_interaction = no
 	icon = legend
 	
@@ -707,10 +707,10 @@ daddy_pika_adopt_f = {
 	ai_will_do = 0
 }
 
-daddy_pika_disown = {
+skdp_daddy_pika_disown = {
 	category = interaction_category_uncategorized
 	interface_priority = 8994
-	desc = daddy_pika_disown_desc
+	desc = skdp_daddy_pika_disown_desc
 	common_interaction = no
 	icon = legend
 	
@@ -742,9 +742,9 @@ daddy_pika_disown = {
 	ai_will_do = 0
 }
 
-daddy_pika_boost_stats = {
+skdp_daddy_pika_boost_stats = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_boost_stats_desc
+	desc = skdp_daddy_pika_boost_stats_desc
 	common_interaction = no
 	icon = legend
 
@@ -766,12 +766,12 @@ daddy_pika_boost_stats = {
 		scope:recipient = {
 			if = {
 				limit = {
-					has_trait = boost_stats
+					has_trait = skdp_boost_stats
 				}
-				remove_trait = boost_stats
+				remove_trait = skdp_boost_stats
 			}
 			else = {
-				add_trait = boost_stats
+				add_trait = skdp_boost_stats
 			}
 		}
 	}
@@ -866,9 +866,9 @@ daddy_pika_murder = {
 }
 
 #囚禁
-daddy_pika_imprison = {
+skdp_daddy_pika_imprison = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_imprison_desc
+	desc = skdp_daddy_pika_imprison_desc
 	common_interaction = no
 	icon = legend
 
@@ -898,9 +898,9 @@ daddy_pika_imprison = {
 	ai_will_do = 0
 }
 #夺取头衔
-daddy_pika_usurpy_surp = {
+skdp_daddy_pika_usurpy_surp = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_usurpy_surp_desc
+	desc = skdp_daddy_pika_usurpy_surp_desc
 	
 	use_diplomatic_range = no
 	auto_accept = yes
@@ -941,9 +941,9 @@ daddy_pika_usurpy_surp = {
 	}
 }
 #获得其领主宣称
-daddy_pika_claim_title = {
+skdp_daddy_pika_claim_title = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_claim_title_desc
+	desc = skdp_daddy_pika_claim_title_desc
 	use_diplomatic_range = no
 	ignores_pending_interaction_block = yes
 	target_type = title
@@ -989,7 +989,7 @@ daddy_pika_claim_title = {
 	}
 }
 #剥夺头衔
-daddy_pika_revoke_title = {
+skdp_daddy_pika_revoke_title = {
 	category = interaction_category_uncategorized
 	interface_priority = 4988
 	common_interaction = yes
@@ -999,7 +999,7 @@ daddy_pika_revoke_title = {
 	use_diplomatic_range = no
 	ignores_pending_interaction_block = yes
 	
-	desc = daddy_pika_revoke_title_desc
+	desc = skdp_daddy_pika_revoke_title_desc
 
 	special_interaction = revoke_title_interaction
 	interface = revoke_title
@@ -1085,7 +1085,7 @@ daddy_pika_revoke_title = {
 	}
 }
 
-daddy_pika_offer_vassal_inter = {
+skdp_daddy_pika_offer_vassal_inter = {
 	category = interaction_category_uncategorized
 	interface_priority = 4995
 	common_interaction = yes
@@ -1095,7 +1095,7 @@ daddy_pika_offer_vassal_inter = {
 	use_diplomatic_range = no
 	ignores_pending_interaction_block = yes
 	
-	desc = daddy_pika_offer_vassal_inter_desc
+	desc = skdp_daddy_pika_offer_vassal_inter_desc
 
 	# Works in vanilla and A Game of Thrones: only government flags are checked, never AGOT-only
 	# triggers/traits, so the file parses the same in both. AGOT dragons are never landed.
@@ -1201,9 +1201,9 @@ daddy_pika_offer_vassal_inter = {
 	}
 }
 #加入宫廷
-daddy_pika_add_to_court = {
+skdp_daddy_pika_add_to_court = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_add_to_court_desc
+	desc = skdp_daddy_pika_add_to_court_desc
 	common_interaction = no
 	icon = legend
 
@@ -1236,10 +1236,10 @@ daddy_pika_add_to_court = {
 }
 
 #添加小妾
-daddy_pika_concubine_cheat = {
+skdp_daddy_pika_concubine_cheat = {
 	category = interaction_category_uncategorized
 	interface_priority = 8999
-	desc = daddy_pika_concubine_cheat_desc
+	desc = skdp_daddy_pika_concubine_cheat_desc
 	common_interaction = no
 	icon = legend
 	# CK3 1.20: sort_order is not an interaction field (interface_priority orders them). sort_order = 10
@@ -1271,9 +1271,9 @@ daddy_pika_concubine_cheat = {
 	}
 }
 #怀孕
-daddy_pika_impregnate_cheat = {
+skdp_daddy_pika_impregnate_cheat = {
 	category = interaction_debug_main
-	desc = daddy_pika_impregnate_cheat_desc
+	desc = skdp_daddy_pika_impregnate_cheat_desc
 	common_interaction = no
 	interface_priority = 8997
 	icon = legend
@@ -1311,7 +1311,7 @@ daddy_pika_impregnate_cheat = {
 
 ### ATTEMPTING SLEEP WITH CHARACTER INTERACTION ###
 
-dp_sex_interaction = { #一起睡觉
+skdp_dp_sex_interaction = { #一起睡觉
     category = interaction_category_uncategorized
     use_diplomatic_range = no
     ignores_pending_interaction_block = yes
@@ -1330,15 +1330,15 @@ dp_sex_interaction = { #一起睡觉
         }
     }
 
-    on_accept = { scope:actor = { trigger_event = dp_char_interactions.11 } }
+    on_accept = { scope:actor = { trigger_event = skdp_char_interactions.11 } }
     auto_accept = yes
 }
 
 
 #获得强牵制
-daddy_pika_add_strong_hook = {
+skdp_daddy_pika_add_strong_hook = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_add_strong_hook_desc
+	desc = skdp_daddy_pika_add_strong_hook_desc
 	common_interaction = no
 	icon = legend
 
@@ -1367,9 +1367,9 @@ daddy_pika_add_strong_hook = {
 	}
 }
 #绝罚
-daddy_pika_excommunicate = {
+skdp_daddy_pika_excommunicate = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_excommunicate_desc
+	desc = skdp_daddy_pika_excommunicate_desc
 	common_interaction = no
 	icon = legend
 	interface_priority = 5995
@@ -1401,10 +1401,10 @@ daddy_pika_excommunicate = {
 	ai_will_do = 0
 }
 
-daddy_pika_remove_excommunication = {
+skdp_daddy_pika_remove_excommunication = {
 	category = interaction_category_uncategorized
 	interface_priority = 5993
-	desc = daddy_pika_remove_excommunication_desc
+	desc = skdp_daddy_pika_remove_excommunication_desc
 	common_interaction = no
 	icon = off
 	# CK3 1.20: sort_order is not an interaction field (interface_priority orders them). sort_order = 10
@@ -1433,9 +1433,9 @@ daddy_pika_remove_excommunication = {
 	ai_will_do = 0
 }
 #自杀
-daddy_pika_commit_suicide = {
+skdp_daddy_pika_commit_suicide = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_commit_suicide_desc
+	desc = skdp_daddy_pika_commit_suicide_desc
 	common_interaction = no
 	interface_priority = 1991
 	icon = legend
@@ -1465,9 +1465,9 @@ daddy_pika_commit_suicide = {
 	ai_will_do = 0
 }
 #忘族灭种
-daddy_pika_extermination_process = {
+skdp_daddy_pika_extermination_process = {
 	category = interaction_category_uncategorized
-	desc = daddy_pika_extermination_process_desc
+	desc = skdp_daddy_pika_extermination_process_desc
 	common_interaction = no
 	interface_priority = 1999
 	icon = legend
@@ -1498,10 +1498,10 @@ daddy_pika_extermination_process = {
 	ai_will_do = 0
 }
 
-daddy_pika_designate_survivors = {
+skdp_daddy_pika_designate_survivors = {
 	category = interaction_category_uncategorized
 	interface_priority = 6994
-	desc = daddy_pika_designate_survivors_desc
+	desc = skdp_daddy_pika_designate_survivors_desc
 	common_interaction = no
 	# CK3 1.20: sort_order is not an interaction field (interface_priority orders them). sort_order = 10
 	
@@ -1528,10 +1528,10 @@ daddy_pika_designate_survivors = {
 	ai_will_do = 0
 }
 
-daddy_pika_designate_survivors_remove = {
+skdp_daddy_pika_designate_survivors_remove = {
 	category = interaction_category_uncategorized
 	interface_priority = 6993
-	desc = daddy_pika_designate_survivors_remove_desc
+	desc = skdp_daddy_pika_designate_survivors_remove_desc
 	common_interaction = no
 	# CK3 1.20: sort_order is not an interaction field (interface_priority orders them). sort_order = 10
 	
@@ -1561,10 +1561,10 @@ daddy_pika_designate_survivors_remove = {
 	ai_will_do = 0
 }
 
-daddy_pika_murder_off_dynasty = {
+skdp_daddy_pika_murder_off_dynasty = {
 	category = interaction_category_uncategorized
 	interface_priority = 1998
-	desc = daddy_pika_murder_off_dynasty_desc
+	desc = skdp_daddy_pika_murder_off_dynasty_desc
 	common_interaction = no
 	# CK3 1.20: sort_order is not an interaction field (interface_priority orders them). sort_order = 10
 	

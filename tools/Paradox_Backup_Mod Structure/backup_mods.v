@@ -57,6 +57,7 @@ struct ModBackup {
 	source_bytes               u64
 	archive_files              int
 	portable_path              string
+	portable_launcher          string
 	outer_descriptor_generated bool
 	original_launcher_backup   string
 	verified                   bool
@@ -66,7 +67,7 @@ struct ModBackup {
 struct Manifest {
 	started_utc    string
 	mods_directory string
-	layout         string = '<folder>.mod beside <folder>/descriptor.mod and all mod files'
+	layout         string = 'ZIP root is the mod root (descriptor.mod, common/, events/, ...); portable launchers in launchers/'
 	implementation string = 'V'
 mut:
 	finished_utc    string
@@ -297,12 +298,6 @@ fn sha256_file(path string) !string {
 	return digest.sum([]u8{}).hex()
 }
 
-fn zip_add_bytes(mut archive szip.Zip, name string, data []u8) ! {
-	archive.open_entry(name)!
-	defer { archive.close_entry() }
-	archive.write_entry(data)!
-}
-
 fn zip_add_file(mut archive szip.Zip, name string, path string) !string {
 	archive.open_entry(name)!
 	defer { archive.close_entry() }
@@ -368,20 +363,59 @@ fn verify_archive(path string, expected map[string]string) ! {
 		}
 		seen[name] = true
 	}
+	// Final guard on the finished ZIP: the game reads the ZIP root as the mod root.
+	if 'descriptor.mod' !in seen {
+		return error('UPLOAD LAYOUT CHECK FAILED: descriptor.mod is not at the ZIP root')
+	}
 }
 
-fn write_archive(path string, folder string, files []string, launcher string, compression int) !(map[string]string, u64) {
+const content_folders = ['common', 'events', 'gfx', 'gui', 'localization', 'history', 'map_data',
+	'music', 'sound', 'fonts', 'content_source', 'tests', 'data_binding', 'notifications']
+
+// Refuses any layout that would upload but not load: the game mounts a Paradox Mods
+// ZIP as the mod folder itself, so the content must not sit one directory down.
+fn check_upload_layout(base string, files []string) ![]string {
+	if 'descriptor.mod' !in files {
+		return error('UPLOAD LAYOUT CHECK FAILED: no descriptor.mod at the mod root')
+	}
+	mut has_content := false
+	for file in files {
+		top := file.all_before('/')
+		if file.contains('/') && top.to_lower() in content_folders {
+			has_content = true
+		}
+		if file != 'descriptor.mod' && os.base(file).to_lower() == 'descriptor.mod'
+			&& file.count('/') == 1 {
+			return error('UPLOAD LAYOUT CHECK FAILED: nested ${file}; the mod folder looks double-nested (move its contents up one level)')
+		}
+		if !file.contains('/') && file.to_lower().ends_with('.mod') && file != 'descriptor.mod' {
+			return error('UPLOAD LAYOUT CHECK FAILED: launcher file ${file} is inside the mod folder; it belongs beside the folder, not in it')
+		}
+	}
+	mut warnings := []string{}
+	for file in files {
+		if os.base(file).to_lower() == 'descriptor.mod' && file.count('/') > 1 {
+			warnings << 'Extra ${file} (an old copy?) will be uploaded with the mod'
+		}
+	}
+	if !has_content {
+		warnings << 'No common/, events/, gfx/, localization/ ... folder at the mod root; check that ${base} is not nested'
+	}
+	return warnings
+}
+
+// The ZIP root is the mod root: descriptor.mod, common/, events/, ... sit at the
+// top level. The launcher mounts a downloaded archive (archive="...zip") as the mod
+// folder itself, so any enclosing folder or outer .mod would hide the content.
+fn write_archive(path string, folder string, files []string, compression int) !(map[string]string, u64) {
 	mut archive := szip.open(path, unsafe { szip.CompressionLevel(compression) }, .write)!
 	defer { archive.close() }
-	base := os.base(folder)
 	mut expected := map[string]string{}
-	zip_add_bytes(mut archive, base + '.mod', launcher.bytes())!
-	expected[base + '.mod'] = sha256.hexhash(launcher)
 	mut source_bytes := u64(0)
 	for relative in files {
 		source := os.join_path(folder, relative)
 		before := os.stat(source)!
-		name := base + '/' + relative
+		name := relative
 		expected[name] = zip_add_file(mut archive, name, source)!
 		after_hash := sha256_file(source)!
 		after := os.stat(source)!
@@ -423,6 +457,11 @@ fn package_mod(folder string, run_dir string, compression int) !ModBackup {
 		return error('Archive-based launcher descriptor needs manual review')
 	}
 	mut warnings := []string{}
+	for field in ['path', 'archive'] {
+		if quoted_field(inner, field)! != '' {
+			warnings << 'Internal descriptor.mod contains a ${field}= line; remove it before uploading'
+		}
+	}
 	for field in ['name', 'version', 'supported_version', 'remote_file_id'] {
 		if quoted_field(inner, field)! != quoted_field(outer, field)! {
 			warnings << 'Internal and external ${field} differ; existing values preserved'
@@ -430,19 +469,21 @@ fn package_mod(folder string, run_dir string, compression int) !ModBackup {
 	}
 	launcher := portable_launcher(outer, base)!
 	files := source_files(folder)!
+	warnings << check_upload_layout(base, files)!
 	final_zip := os.join_path(run_dir, 'zips', base + '.zip')
 	partial := final_zip + '.partial'
 	if os.exists(final_zip) || os.exists(partial) {
 		return error('Backup archive already exists: ${final_zip}')
 	}
-	expected, source_bytes := write_archive(partial, folder, files, launcher, compression)!
+	expected, source_bytes := write_archive(partial, folder, files, compression)!
 	if source_files(folder)! != files {
 		return error('Files were added or removed during backup; retry')
 	}
-	if expected[base + '/descriptor.mod'] != sha256.hexhash(inner_original) {
+	if expected['descriptor.mod'] != sha256.hexhash(inner_original) {
 		return error('Internal descriptor changed during packaging')
 	}
 	verify_archive(partial, expected)!
+	write_new(os.join_path(run_dir, 'launchers', base + '.mod'), launcher)!
 	if has_outer {
 		write_new(os.join_path(run_dir, 'original_launchers', base + '.mod'), outer_original)!
 	}
@@ -459,6 +500,7 @@ fn package_mod(folder string, run_dir string, compression int) !ModBackup {
 		source_bytes:               source_bytes
 		archive_files:              expected.len
 		portable_path:              'mod/' + base
+		portable_launcher:          'launchers/' + base + '.mod'
 		outer_descriptor_generated: !has_outer
 		original_launcher_backup:   if has_outer {
 			'original_launchers/' + base + '.mod'
@@ -489,7 +531,8 @@ fn usage() {
 	println('backup_mods.exe [--list] [--mod FOLDER ...] [--mods-dir PATH]')
 	println('                [--output-dir PATH] [--compression 1-9]\n')
 	println('Without options, back up every local mod using backup_settings.json.')
-	println('Each ZIP contains <folder>.mod beside <folder>/descriptor.mod and all mod files.')
+	println('Each ZIP holds the mod folder contents at its root (descriptor.mod, common/, ...),')
+	println('ready to upload to Paradox Mods. Portable <folder>.mod launchers go in launchers/.')
 	println('Output defaults to a new dated folder under runs beside the executable.')
 }
 
@@ -525,6 +568,7 @@ fn run_backup(opts Options) !int {
 	os.mkdir_all(opts.output_dir)!
 	os.mkdir(run_dir)!
 	os.mkdir(os.join_path(run_dir, 'zips'))!
+	os.mkdir(os.join_path(run_dir, 'launchers'))!
 	os.mkdir(os.join_path(run_dir, 'original_launchers'))!
 	mut manifest := Manifest{
 		started_utc:     started.format_rfc3339_micro()
@@ -559,7 +603,7 @@ fn run_backup(opts Options) !int {
 		'Verified: ${manifest.mods.len}/${folders.len} local mods',
 		'Failed: ${manifest.errors.len}',
 		'ZIP files: ' + os.join_path(run_dir, 'zips'),
-		'Layout: each ZIP contains <folder>.mod beside <folder>/descriptor.mod.',
+		'Layout: ZIP root = mod root (descriptor.mod, common/, ...); upload as-is.',
 		'Installed source files were not changed.',
 		'',
 	]

@@ -1,7 +1,7 @@
 ﻿l_german:
-  trait_boost_stats:0 "Alle Werte steigern"
-  trait_boost_stats_desc:0 "Erhöht alle Attribute um 50."
-  trait_boost_stats_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] ist eine legendäre Gestalt, die mit außergewöhnlichen Fähigkeiten gesegnet wurde."
+  trait_skdp_boost_stats:0 "Alle Werte steigern"
+  trait_skdp_boost_stats_desc:0 "Erhöht alle Attribute um 50."
+  trait_skdp_boost_stats_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] ist eine legendäre Gestalt, die mit außergewöhnlichen Fähigkeiten gesegnet wurde."
 
   trait_boost_hufu:0 "Kaiserlicher Autoritätsschub"
   trait_boost_hufu_desc:0 "Um den Preis des eigenen Lebens wird die Kraft von Himmel und Erde genutzt, um die Entscheidungen des Kaisers weiser zu machen und so Ordnung, Stabilität und Wohlstand im Reich zu sichern."

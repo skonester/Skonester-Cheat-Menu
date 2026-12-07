@@ -46,11 +46,119 @@ X1_modifier = {
 	build_speed = -100.0
 	holding_build_speed = -100.0
 	domicile_build_speed = -100.0
+
+	# --- CK3 1.20/1.21 additions (all keys checked against the 1.21 script_docs dump) ---
+	# Construction: 1.21 districts
+	district_build_speed = -0.99
+	district_build_gold_cost = -0.9
+	district_build_prestige_cost = -0.9
+	district_build_piety_cost = -0.9
+
+	# Economy: 1.21 split taxes
+	all_tax_mult = 1
+
+	# Merchants and trade
+	trade_post_limit_add = 10
+	max_trade_routes = 5
+	max_commission_routes = 5
+	max_trade_schemes_add = 3
+	trade_capacity_mult = 1
+	trade_competitiveness_mult = 1
+	trade_route_length_add = 5
+	trade_expertise_growth_mult = 1
+	monthly_income_from_trade_mult = 1
+	owned_trade_scheme_success_chance_add = 50
+	enemy_trade_scheme_success_chance_add = -999
+	mercenary_hire_limit = 5
+
+	# Church and faith
+	clergy_opinion = 50
+	religious_head_opinion = 50
+	religious_vassal_opinion = 50
+	monthly_piety_gain_mult = 1
+	religious_tax_mult = 1
+	monthly_religious_income_mult = 1
+	holy_order_hire_cost_mult = -0.9
+	faith_conversion_piety_cost_mult = -0.9
+	monthly_treasury_from_cardinal_budget_mult = 1
+
+	# Administration, governors, treasury and influence
+	governor_efficiency_add = 0.5
+	realm_governor_efficiency_add = 0.25
+	monthly_influence_mult = 1
+	monthly_merit_mult = 1
+	legitimacy_gain_mult = 1
+	monthly_treasury_from_vassals_mult = 1
+
+	# Popular opinion and control in your own capital (1.21)
+	popular_opinion_add_even_if_baron = 50
+	control_baseline_add_even_if_baron = 100
+
+	# Your capital barony grows to province size level 10 (1.21 district slots scale with size)
+	character_capital_province_size_baseline_add = 1000
+	character_capital_monthly_province_size_change_add = 200
+	character_capital_county_monthly_prosperity_growth_add = 5
+
+	# More trade-route reach and slower expertise loss (1.21 merchants)
+	max_trade_goods_on_route = 3
+	max_trade_markets_on_route = 3
+	trade_expertise_decline_mult = -0.9
+	owned_trade_scheme_success_chance_max_add = 50
+
+	# Vassals send more of the newer resources (church piety, barter goods)
+	vassal_piety_contribution_mult = 1
+	vassal_barter_goods_contribution_mult = 1
 }
 
+# Applied per barony by "Undertake Great Works" (X_build).
+# CK3 1.21: buildings live in districts. A province gets more district slots as its
+# size level rises (vanilla province_size_level_10 = +5, engine cap MAX_DISTRICTS 7,
+# MAX_BUILDINGS 8 per district). This pushes size to the max and cancels its penalties.
 X2_modifier = {
+	icon = county_modifier_prosperity_positive
 	stacking = no
+
+	# Slots
 	building_slot_add = 4
+	district_slot_add = 4
+
+	# Grow to province size level 10 (raw 1000) quickly
+	province_size_baseline_add = 1000
+	monthly_province_size_change = 200
+	food_supply_add = 2000
+
+	# Cancel big-province penalties (level 10: control -85, opinion -25, epidemics -20)
+	control_baseline_add = 100
+	monthly_control_change = 10
+	popular_opinion_add = 50
+	epidemic_resistance = 50
+
+	# Construction
+	build_speed = -0.9
+	holding_build_speed = -0.9
+	district_build_speed = -0.9
+	build_gold_cost = -0.9
+	district_build_gold_cost = -0.9
+
+	# Economy, merchants and church
+	all_tax_mult = 1
+	religious_tax_mult = 1
+	prosperity_growth = 5
+	trade_capacity_mult = 1
+	trade_competitiveness_mult = 1
+
+	# Defense
+	fort_level = 5
+	garrison_size = 1
+	supply_limit_mult = 1
+	levy_size = 1
+	levy_reinforcement_rate = 1
+	stationed_maa_reinforcement_rate = 1
+
+	# Keep the population content and prosperous as it grows
+	monthly_popular_opinion_change = 5
+	prosperity_growth_factor = 1
+	trade_capacity_add = 20
 }
 
 X_hospitals = {

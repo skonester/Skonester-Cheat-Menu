@@ -31,8 +31,8 @@
   zhuge_buff_05_delete01_tt:0 "Убрать 500 славы."
   zhuge_buff_05_delete02_tt:0 "Сбросить славу до нуля."
 
-  daddy_pika_add_strong_hook:0 "Получить сильный компромат"
-  daddy_pika_add_strong_hook_desc:0 "Обзаведись тайной властью над этой душой — скрытой цепью, невидимой, но неразрывной."
+  skdp_daddy_pika_add_strong_hook:0 "Получить сильный компромат"
+  skdp_daddy_pika_add_strong_hook_desc:0 "Обзаведись тайной властью над этой душой — скрытой цепью, невидимой, но неразрывной."
 
   strong_test_hook:0 "Последователь Одина"
   strong_hook:0 "Последователь Одина"

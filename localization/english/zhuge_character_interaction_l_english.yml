@@ -31,8 +31,8 @@
  zhuge_buff_05_delete01_tt:0 "Remove 500 Glory."
  zhuge_buff_05_delete02_tt:0 "Reset Glory to zero."
  
- daddy_pika_add_strong_hook:0 "Gain Strong Hook"
- daddy_pika_add_strong_hook_desc:0 "Secure secret sway over this soul, a hidden chain unseen yet unbreakable."
+ skdp_daddy_pika_add_strong_hook:0 "Gain Strong Hook"
+ skdp_daddy_pika_add_strong_hook_desc:0 "Secure secret sway over this soul, a hidden chain unseen yet unbreakable."
  
  strong_test_hook:0 "Divine Attachment"
  strong_hook:0 "Divine Attachment"
